@@ -1,0 +1,15 @@
+import datetime
+
+a=datetime.date(2025,11,27)
+b=datetime.time(11,26,00)
+curt=datetime.datetime.now()
+c=datetime.date.today()
+aft_7=datetime.timedelta(days=7)
+d=datetime.date(2026,6,9)
+e=datetime.date(2005,9,2)
+print(a)
+print(b)
+print(curt)
+print(c+aft_7)
+print(d-c)
+print(c-e)
